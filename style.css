@@ -1,0 +1,14 @@
+#map {
+    width: 100%;
+    height: 100%;
+}
+.favorite-btn {
+    cursor: pointer;
+    font-size: 1.2rem;
+    color: #ccc;
+    border: none;
+    background: none;
+}
+.favorite-btn.active {
+    color: #ffc107;
+}

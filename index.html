@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Monumentos de Málaga</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" />
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="d-flex flex-column vh-100 m-0">
+
+    <nav class="navbar navbar-dark px-3 shadow-sm" style="background-color: #1b74e4;">
+        <span class="navbar-brand mb-0 h1 fs-4">Monumentos de Málaga</span>
+        <button id="authBtn" class="btn btn-secondary btn-sm text-white" onclick="handleAuth()">Login</button>
+    </nav>
+
+    <div class="d-flex flex-grow-1 overflow-hidden">
+        
+        <div id="map" class="flex-grow-1 h-100"></div>
+
+        <div id="sidebar" class="bg-white overflow-auto h-100 border-start" style="width: 650px; min-width: 350px;">
+            <div id="poi-list" class="list-group list-group-flush">
+                </div>
+        </div>
+        
+    </div>
+
+    <footer class="text-white text-center py-3 mt-auto" style="background-color: #0d6efd; font-size: 1.1rem;">
+        Esteban Molina Ruiz 2DAW - Málaga
+    </footer>
+
+    <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="js/app.js"></script>
+</body>
+</html>
